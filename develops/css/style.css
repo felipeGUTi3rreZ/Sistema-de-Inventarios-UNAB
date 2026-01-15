@@ -1,0 +1,117 @@
+/* NAVBAR */
+
+/* TAMAÑO PARA DISPOSITIVOS MOVILES */
+@media (max-width: 576px) {
+    #logoUnab {
+        width: 100px;
+        height: 90px;
+    }
+
+    #usuario {
+        display: none;
+    }
+
+    span {
+        display: none; /* Oculta el "Bienvenido Usuario" */
+    }
+}
+
+/* TAMAÑO PARA TABLETS */
+@media (min-width: 577px) and (max-width: 992px) {
+    #logoUnab {
+        width: 150px;
+    }
+
+    #usuario {
+        width: 35px;
+    }
+
+    span {
+        font-size: 14px;
+    }
+}
+
+/* Estilo del navbar (barra de navegación) */ 
+.container-fluid{
+    width: 100px;
+    background-color: #b02427;
+    --bs-gutter-x: none;
+}
+
+#navbarNav{
+    background-color: #b02427;
+    position: relative;
+}
+
+/* Cambio de color de los hipervinculos*/
+.container-fluid a{
+    color: white;
+}
+
+/* Cambio de altura para las imagenes dentro del navbar*/
+.container-fluid img {
+    height: 100px;
+}
+
+/* Cambio de color a la animación hover a azul marino*/
+.container-fluid .nav-link {
+    --bs-nav-link-hover-color: #141d2e;
+    --bs-nav-link-active-color: #141d2e;
+}
+
+/* Cambio de color a span */
+span {
+    color: white;
+}
+
+/* FOOTER */
+
+/* Diseño footer (pie de pagina) */
+.footer img{
+    bottom: 0;
+    width: 1900px;
+    height: 200px;
+    border: solid;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    left: 10px;
+}
+
+/* Ajustar tamaño de texto en footer */
+p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FORMULARIO */
+.contenedor-form {
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 12px;
+    padding: 20px;
+    background: gray;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #fff;
+}
+
+#firma {
+    width: 460px;
+    background-color: #fff;
+    border: 1px solid #333;
+    cursor: crosshair;
+}
+
+.contenedor-form h1{
+    color: #fff;
+}
+
+.contenedor-form hr{
+    font-weight: bold;
+    color: black;
+}
+
