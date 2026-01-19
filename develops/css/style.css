@@ -29,6 +29,14 @@
     span {
         font-size: 14px;
     }
+
+    .contenedor-form {
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 12px;
+    padding: 20px;
+    background: gray;
+}
 }
 
 /* Estilo del navbar (barra de navegación) */ 
@@ -87,7 +95,6 @@ p{
 
 /* FORMULARIO */
 .contenedor-form {
-    max-width: 500px;
     margin: 50px auto;
     border-radius: 12px;
     padding: 20px;
@@ -113,5 +120,13 @@ p{
 .contenedor-form hr{
     font-weight: bold;
     color: black;
+}
+
+.tablas{
+    --bs-table-color: black;
+}
+
+#observaciones{
+    width: 1000px;
 }
 

@@ -134,53 +134,338 @@
                     <option value="2">Otro (detallar)</option>
                 </select>
             </div>
-            <!--Campo para firma usuario-->
-            <div class="mb-3">
-                <canvas id="firma"></canvas>
-            </div>
-            <button type="submit" class="btn btn-primary">Submit</button>
         </form>
     </div>
-    <table class="table">
+    <div class="tablas">
+        <!--Tabla de Asignación de Equipos-->
+        <h3> Información de Equipos Asignados </h3>
+        <table class="table table-bordered border-dark" id="tabla-asig">
+            <!--Cabeza de la tabla-->
+            <thead>
+                <tr>
+                    <!--Columnas de la tabla-->
+                    <th scope="col">Equipo/Periferico</th>
+                    <th scope="col">Cantidad</th>
+                    <th scope="col">Descripción</th>
+                    <th scope="col">S/N | Activo Fijo</th>
+                </tr>
+            </thead>
+            <!--Cuerpo de la tabla-->
+            <tbody>
+                <!--Primera Fila-->
+                <tr>
+                    <td>
+                        <!--Selector de opciones de equipo/periferico-->
+                        <select class="form-select" id="seleccion-asig-1">
+                            <option selected>Notebook</option>
+                            <option value="1">Desktop</option>
+                            <option value="2">All in One</option>
+                            <option value="3">Mouse</option>
+                            <option value="4">Teclado</option>
+                            <option value="5">Cargador</option>
+                            <option value="6">Monitor</option>
+                            <option value="7">Camara</option>
+                            <option value="8">Otro (detallar)</option>    
+                        </select>
+                    </td>
+                    <td>
+                        <!--Input para cantidad-->
+                        <input type="number" class="form-control" id="cantidad-asig-1">
+                    </td>
+                    <td>
+                        <!--Input para descripción-->
+                        <input type="string" class="form-control" id="descripción-asig-1">
+                    </td>
+                    <td>
+                        <!--Input para numero de serie o activo fijo-->
+                        <input type="string" class="form-control" id="sn-asig-1">
+                    </td>
+                </tr>
+                <!--Segunda Fila-->
+                <tr>
+                    <td>
+                        <select class="form-select" id="seleccion-asig-2">
+                            <option selected>Notebook</option>
+                            <option value="1">Desktop</option>
+                            <option value="2">All in One</option>
+                            <option value="3">Mouse</option>
+                            <option value="4">Teclado</option>
+                            <option value="5">Cargador</option>
+                            <option value="6">Monitor</option>
+                            <option value="7">Camara</option>
+                            <option value="8">Otro (detallar)</option>    
+                        </select>
+                    </td>
+                    <td>
+                        <input type="number" class="form-control" id="cantidad-asig-2">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="descripción-2">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="sn-asig-2">
+                    </td>
+                </tr>
+                <!--Tercera Fila-->
+                <tr>
+                    <td>
+                        <select class="form-select" id="seleccion-asig-3">
+                            <option selected>Notebook</option>
+                            <option value="1">Desktop</option>
+                            <option value="2">All in One</option>
+                            <option value="3">Mouse</option>
+                            <option value="4">Teclado</option>
+                            <option value="5">Cargador</option>
+                            <option value="6">Monitor</option>
+                            <option value="7">Camara</option>
+                            <option value="8">Otro (detallar)</option>    
+                        </select>
+                    </td>
+                    <td>
+                        <input type="number" class="form-control" id="cantidad-asig-3">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="descripción-3">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="sn-asig-3">
+                    </td>
+                </tr>
+                <!--Cuarta Fila-->
+                <tr>
+                    <td>
+                        <select class="form-select" id="seleccion-asig-4">
+                            <option selected>Notebook</option>
+                            <option value="1">Desktop</option>
+                            <option value="2">All in One</option>
+                            <option value="3">Mouse</option>
+                            <option value="4">Teclado</option>
+                            <option value="5">Cargador</option>
+                            <option value="6">Monitor</option>
+                            <option value="7">Camara</option>
+                            <option value="8">Otro (detallar)</option>    
+                        </select>
+                    </td>
+                    <td>
+                        <input type="number" class="form-control" id="cantidad-asig-4">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="descripción-4">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="sn-asig-4">
+                    </td>
+                </tr>
+                <!--Quinta Fila-->
+                <tr>
+                    <td>
+                        <select class="form-select" id="seleccion-asig-5">
+                            <option selected>Notebook</option>
+                            <option value="1">Desktop</option>
+                            <option value="2">All in One</option>
+                            <option value="3">Mouse</option>
+                            <option value="4">Teclado</option>
+                            <option value="5">Cargador</option>
+                            <option value="6">Monitor</option>
+                            <option value="7">Camara</option>
+                            <option value="8">Otro (detallar)</option>    
+                        </select>
+                    </td>
+                    <td>
+                        <input type="number" class="form-control" id="cantidad-asig-5">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="descripción-5">
+                    </td>
+                    <td>
+                        <input type="string" class="form-control" id="sn-asig-5">
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <!--Tabla de Devolución-->
+    <h3>Devolución de Equipo Asignado</h3>
+    <table class="table table-bordered border-dark" id="tabla-devo">
         <thead>
             <tr>
-            <th scope="col">#</th>
-            <th scope="col">First</th>
-            <th scope="col">Last</th>
-            <th scope="col">Handle</th>
+                <th scope="col">Equipo/Periferico</th>
+                <th scope="col">Cantidad</th>
+                <th scope="col">Descripción</th>
+                <th scope="col">S/N / Activo Fijo</th>
             </tr>
         </thead>
         <tbody>
+            <!--Primera Fila-->
             <tr>
-            <th scope="row">1</th>
-            <td>Mark</td>
-            <td>Otto</td>
-            <td>@mdo</td>
+                <td>
+                    <select class="form-select" id="seleccion-devo-1">
+                        <option selected>Notebook</option>
+                        <option value="1">Desktop</option>
+                        <option value="2">All in One</option>
+                        <option value="3">Mouse</option>
+                        <option value="4">Teclado</option>
+                        <option value="5">Cargador</option>
+                        <option value="6">Monitor</option>
+                        <option value="7">Camara</option>
+                        <option value="8">Otro (detallar)</option>    
+                    </select>
+                </td>
+                <td>
+                    <input type="number" class="form-control" id="cantidad-devo-1">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="descripción-devo-1">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="sn-devo-1">
+                </td>
             </tr>
+            <!--Segunda Fila-->
             <tr>
-            <th scope="row">2</th>
-            <td>Jacob</td>
-            <td>Thornton</td>
-            <td>@fat</td>
+                <td>
+                    <select class="form-select" id="seleccion-devo-2">
+                        <option selected>Notebook</option>
+                        <option value="1">Desktop</option>
+                        <option value="2">All in One</option>
+                        <option value="3">Mouse</option>
+                        <option value="4">Teclado</option>
+                        <option value="5">Cargador</option>
+                        <option value="6">Monitor</option>
+                        <option value="7">Camara</option>
+                        <option value="8">Otro (detallar)</option>    
+                    </select>
+                </td>
+                <td>
+                    <input type="number" class="form-control" id="cantidad-devo-2">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="descripción-devo-2">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="sn-devo-2">
+                </td>
             </tr>
+            <!--Tercera Fila-->
             <tr>
-            <th scope="row">3</th>
-            <td>John</td>
-            <td>Doe</td>
-            <td>@social</td>
+                <td>
+                    <select class="form-select" id="seleccion-devo-3">
+                        <option selected>Notebook</option>
+                        <option value="1">Desktop</option>
+                        <option value="2">All in One</option>
+                        <option value="3">Mouse</option>
+                        <option value="4">Teclado</option>
+                        <option value="5">Cargador</option>
+                        <option value="6">Monitor</option>
+                        <option value="7">Camara</option>
+                        <option value="8">Otro (detallar)</option>    
+                    </select>
+                </td>
+                <td>
+                    <input type="number" class="form-control" id="cantidad-devo-3">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="descripción-devo-3">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="sn-devo-3">
+                </td>
+            </tr>
+            <!--Cuarta Fila-->
+            <tr>
+                <td>
+                    <select class="form-select" id="seleccion-devo-4">
+                        <option selected>Notebook</option>
+                        <option value="1">Desktop</option>
+                        <option value="2">All in One</option>
+                        <option value="3">Mouse</option>
+                        <option value="4">Teclado</option>
+                        <option value="5">Cargador</option>
+                        <option value="6">Monitor</option>
+                        <option value="7">Camara</option>
+                        <option value="8">Otro (detallar)</option>    
+                    </select>
+                </td>
+                <td>
+                    <input type="number" class="form-control" id="cantidad-devo-4">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="descripción-devo-4">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="sn-devo-4">
+                </td>
+            </tr>
+            <!--Quinta Fila-->
+            <tr>
+                <td>
+                    <select class="form-select" id="seleccion-devo-5">
+                        <option selected>Notebook</option>
+                        <option value="1">Desktop</option>
+                        <option value="2">All in One</option>
+                        <option value="3">Mouse</option>
+                        <option value="4">Teclado</option>
+                        <option value="5">Cargador</option>
+                        <option value="6">Monitor</option>
+                        <option value="7">Camara</option>
+                        <option value="8">Otro (detallar)</option>    
+                    </select>
+                </td>
+                <td>
+                    <input type="number" class="form-control" id="cantidad-devo-5">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="descripción-devo-5">
+                </td>
+                <td>
+                    <input type="string" class="form-control" id="sn-devo-5">
+                </td>
             </tr>
         </tbody>
     </table>
+    <!--Observaciones-->
+    <div id="observaciones-devo">
+        <h3>Observaciones (Estado del Equipo)</h3>
+        <textarea id="comentario" name="comentario"></textarea>
+    </div>
+    <h3>Firma y Entrega</h3>
+    <!--Campo para firma usuario-->
+            <div class="mb-3">
+                <!--Nombre del usuario-->
+                <label for="usuario">Usuario</label>
+                <input type="text">
+                <!--Cuadro Firma Usuario-->
+                <label for="firma-usu">Firma Usuario</label>
+                <canvas id="firma"></canvas>
+            </div>
+            <!--Campo para firma tecnico-->
+            <div class="mb-3">
+                <!--Nombre del tecnico-->
+                <label for="usuario">Tecnico</label>
+                <input type="text">
+                <!--Cuadro Firma Tecnico-->
+                <label for="firma-tec">Firma Tecnico</label>
+                <canvas id="firma"></canvas>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+    <!--Envio de documento a correo-->
+    <div id="correo">
+        <h3>Envio de documento a</h3>
+        <label for="email">Correo UNAB</label>
+        <input type="email" name="email" id="email">
+
+        <label for="pass">Contraseña de Correo</label>
+        <input type="password" name="email" id="email">
+    </div>
     <!--Pie de Pagina(footer)-->
     <footer>
         <div class="footer">
-            <img src="img/footer.png" alt="footer">
             <p>Soporte TI - Todos los derechos reservados ©</p>
         </div> 
     </footer>
 </body>
 </html>
 <!--Script para pizarra de firma (canva)-->
-<script src="js/firma.js"></script>
+<script src="js/asignacion_equipo.js"></script>
 <!--Script de Bootstrap 5-->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
